@@ -7,7 +7,7 @@ def add(a, b):
 
 
 def subtract(a, b):
-    """Subract two numbers."""
+    """Subtract two numbers."""
     return a - b
 
 
@@ -19,5 +19,5 @@ def multiply(a, b):
 def divide(a, b):
     """Divide a by b. Raises ValueError if b is zero."""
     if b == 0:
-        raise ValueError("Cannot devide by zero")
+        raise ValueError("Cannot divide by zero")
     return a / b

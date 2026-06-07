@@ -1,6 +1,6 @@
 # Demo Calculator
 
-A simple Python calulator with basic arithmetic operations.
+A simple Python calculator with basic arithmetic operations.
 
 ## Functions
 
